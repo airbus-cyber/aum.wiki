@@ -1,12 +1,21 @@
 Welcome to the aum wiki!
 
 # Development practices
+## Branch Model
 We follow a simple branch model:
-* master
+* `master`
 * one branch per feature ongoing development
 
 Branch master should be linear.
-A feature branch should be named issueXXX where XXX is the number of the issue being resolved.
-When a feature is complete, the branch is rebased with master and then linearly merged into master.
+A feature branch should be named `issueXXX` where XXX is the number of the issue being resolved.
+When a feature is complete, the branch is rebased with `master` and then linearly merged into `master`.
 
+## Operations
+* merging back in `master`: once feature XXX is complete its branch is merged in `master` and deleted:
+```bash
+git checkout master
+git merge issueXXX
+```
+
+## References
 See https://gist.github.com/chalasr/fd195d83a0a01e4291a8, for a similar yet slightly different model.
