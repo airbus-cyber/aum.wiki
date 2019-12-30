@@ -11,7 +11,12 @@ A feature branch should be named `issueXXX` where XXX is the number of the issue
 When a feature is complete, the branch is rebased with `master` and then linearly merged into `master`.
 
 ## Operations
-* merging back in `master`: once feature XXX is complete its branch is merged in `master` and deleted:
+* create branch `issueXXX` from `master`
+```bash
+git checkout -b issueXXX
+git push --set-upstream origin issueXXX
+```
+* merge back in `master`: once feature XXX is complete its branch is merged in `master` and deleted:
 ```bash
 git checkout master
 git merge issueXXX
