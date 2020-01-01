@@ -20,6 +20,9 @@ git push --set-upstream origin issueXXX
 ```bash
 git checkout master
 git merge issueXXX
+git push
+git push -d origin issueXXX
+git branch -d issueXXX
 ```
 
 ## References
