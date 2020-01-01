@@ -16,7 +16,7 @@ When a feature is complete, the branch is rebased with `master` and then linearl
 git checkout -b issueXXX
 git push --set-upstream origin issueXXX
 ```
-* merge back in `master`: once feature XXX is complete its branch is merged in `master` and deleted:
+* merge back in `master`. Once feature XXX is complete its branch is merged in `master` and deleted:
 ```bash
 git checkout master
 git merge issueXXX
