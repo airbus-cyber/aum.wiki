@@ -34,6 +34,10 @@ git push origin M.m.p
 
 In order to perform a draft release, have these lines in the .travis.yml file:
 ```yml
+    draft: true
+    on:
+        branch: issue26
+        repo: airbus-cyber/aum
 ```
 
 ## References
