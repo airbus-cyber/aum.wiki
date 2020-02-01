@@ -32,7 +32,7 @@ git push origin M.m.p
 ```
 ## Continuous integration with travis
 
-In order to perform a draft release, have these lines in the .travis.yml file:
+In order to perform a draft release, have these lines in the `.travis.yml` file:
 ```yml
     draft: true
     on:
