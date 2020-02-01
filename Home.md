@@ -26,7 +26,7 @@ git push -d origin issueXXX
 git branch -d issueXXX
 ```
 * publish a version with a tag. Once a release is complete on `master`, it is published by the creation of a tag. The version number M.m.p should match variable VERSION in the Makefile. Do not forget to bump if necessary.
-```
+```bash
 git tag -s M.m.p -m "Release M.m.p"
 git push origin M.m.p
 ```
@@ -36,7 +36,7 @@ In order to perform a draft release, have these lines in the .travis.yml file:
 ```yml
     draft: true
     on:
-        branch: issue26
+        branch: issueXXX
         repo: airbus-cyber/aum
 ```
 
