@@ -30,6 +30,7 @@ git branch -d issueXXX
 git tag -s M.m.p -m "Release M.m.p"
 git push origin M.m.p
 ```
+## Continuous integration with travis
 
 ## References
 See https://gist.github.com/chalasr/fd195d83a0a01e4291a8, for a similar yet slightly different model.
