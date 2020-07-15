@@ -1,6 +1,10 @@
 Welcome to the aum wiki!
 
 # Development practices
+
+## Signatures
+All commits should be signed and will be rejected otherwise. Refer to https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification to set up signing.
+
 ## Branch Model
 We follow a simple branch model:
 * `master`
