@@ -20,7 +20,12 @@ When a feature is complete, the branch is rebased with `master` and then linearl
 git checkout -b issueXXX
 git push --set-upstream origin issueXXX
 ```
-* Do not forget to fill the change log (CHANGELOG.md), before merging back to `master`.
+* Before merging back to `master`:
+** do not forget to fill the change log (CHANGELOG.md)
+** rebase the branch, if necessary
+```bash
+git rebase master
+```
 * merge back to `master`. Once feature XXX is complete its branch is merged in `master` and deleted.
 ```bash
 git checkout master
@@ -34,6 +39,7 @@ git branch -d issueXXX
 git tag -s M.m.p -m "Release M.m.p"
 git push origin M.m.p
 ```
+
 ## Continuous integration with travis
 
 In order to perform a draft release, have these lines in the `.travis.yml` file:
