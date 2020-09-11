@@ -21,11 +21,11 @@ git checkout -b issueXXX
 git push --set-upstream origin issueXXX
 ```
 * Before merging back to `master`:
-** do not forget to fill the change log (CHANGELOG.md)
-** rebase the branch, if necessary
-```bash
-git rebase master
-```
+  * do not forget to fill the change log (CHANGELOG.md)
+  * rebase the branch, if necessary
+  ```bash
+  git rebase master
+  ```
 * merge back to `master`. Once feature XXX is complete its branch is merged in `master` and deleted.
 ```bash
 git checkout master
