@@ -49,6 +49,12 @@ In order to perform a draft release, have these lines in the `.travis.yml` file:
         branch: issueXXX
         repo: airbus-cyber/aum
 ```
+## Coding rules
+
+File layout:
+* type definitions
+* private methods (static)
+* public methods
 
 ## References
 See https://gist.github.com/chalasr/fd195d83a0a01e4291a8, for a similar yet slightly different model.
