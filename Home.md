@@ -52,6 +52,10 @@ In order to perform a draft release, have these lines in the `.travis.yml` file:
 ## Coding rules
 
 File layout:
+* includes
+  * external includes (standard library, external dependencies),
+  * internal includes,
+  * public interfaces includes
 * type definitions,
 * private methods (static),
 * public methods.
