@@ -4,7 +4,10 @@ Welcome to the aum wiki!
 
 ## Signatures
 All commits should be signed and will be rejected otherwise. See https://docs.github.com/en/github/authenticating-to-github/managing-commit-signature-verification to set up signing. Quickly, this amounts to:
-* generate a key: gpg --full-generate-key --allow-freeform-uid
+* generate a key: gpg --full-generate-key --allow-freeform-uid (see https://docs.github.com/en/github/authenticating-to-github/generating-a-new-gpg-key)
+* add the public key (gpg --armor --export <key-id>) to your account (see https://docs.github.com/en/github/authenticating-to-github/adding-a-new-gpg-key-to-your-github-account)
+* configure your key in the git repository: git config user.signingkey <key-id> (see https://docs.github.com/en/github/authenticating-to-github/telling-git-about-your-signing-key)
+* set up automatic commit sign in the git repository: git config commit.gpgsign true
 
 ## Branch Model
 We follow a simple branch model:
