@@ -41,7 +41,7 @@ git branch -d issueXXX
 * publish a version with a tag. Once a release is complete on `master`, it is published by the creation of a tag. The version number M.m.p should match variable VERSION in the Makefile. Do not forget to bump if necessary.
 ```bash
 git tag -s M.m.p -m "Release M.m.p"
-git push origin M.m.p
+git push origin --tags
 ```
 
 ## Continuous integration with travis
